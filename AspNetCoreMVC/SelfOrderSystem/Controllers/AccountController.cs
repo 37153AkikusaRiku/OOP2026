@@ -30,7 +30,7 @@ public class AccountController : Controller {
     public async Task<IActionResult> Login(StaffLoginViewModel model) {
         if (!ModelState.IsValid) return View(model);
 
-        // ユーザー名でDBを検索 
+        // ユーザー名でDBを検索 ppp
         var user = await _db.StaffUsers
             .SingleOrDefaultAsync(u => u.UserName == model.UserName);
 
