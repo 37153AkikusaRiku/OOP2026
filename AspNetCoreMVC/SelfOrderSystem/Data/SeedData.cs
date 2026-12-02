@@ -4,9 +4,9 @@ using SelfOrderSystem.Models;
 namespace SelfOrderSystem.Data;
 public class SeedData {
     public static async Task InitializeAsync(AppDbContext db) {
-        if (await db.Categories.AnyAsync()) {
-            return; // 登録済みなら終了
-        }
+        //if (await db.Categories.AnyAsync()) {
+        //    return; // 登録済みなら終了
+        //}
 
         //カテゴリーのデータ登録
         var meat = new Category { Name = "肉料理", SortOrder = 1 };
